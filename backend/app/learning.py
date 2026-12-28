@@ -1,4 +1,4 @@
-"""Feed answers written by human agents back into the knowledge base..
+"""Feed answers written by human agents back into the knowledge base.
 
 An escalation is a gap in the documentation index, and resolving one produces
 exactly the text that would have closed it. Without this the same question
