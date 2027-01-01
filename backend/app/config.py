@@ -1,7 +1,7 @@
 from pydantic import field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
-# Every free OpenRouter model that can do general text QA, tried in order.
+# Every free OpenRouter model that can do general text QA, tried in order..
 # Models advertising structured-output support come first, since the confidence
 # judge must return parseable JSON; the rest follow by general capability.
 #
